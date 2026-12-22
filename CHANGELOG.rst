@@ -14,6 +14,15 @@ Change Log
 Unreleased
 **********
 
+* feat!: publish this package as ``2u-enterprise-integrated-channels`` (was
+  ``enterprise-integrated-channels``), from 2U's fork at
+  https://github.com/edx/2u-enterprise-integrated-channels
+
+  * The ``channel_integrations`` package, Django app labels, migrations, settings and
+    API endpoints are unchanged.
+  * Uninstall ``enterprise-integrated-channels`` before installing the new distribution:
+    both provide ``channel_integrations``.
+
 0.4.0 – 2026-11-16
 ******************
 
