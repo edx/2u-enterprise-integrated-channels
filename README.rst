@@ -1,5 +1,5 @@
-enterprise-integrated-channels
-##############################
+2u-enterprise-integrated-channels
+#################################
 
 |pypi-badge| |ci-badge| |codecov-badge| |doc-badge| |pyversions-badge|
 |license-badge| |status-badge|
@@ -7,8 +7,28 @@ enterprise-integrated-channels
 Purpose
 *******
 
+This is 2U's fork of `openedx/enterprise-integrated-channels`_. It is published on PyPI
+as ``2u-enterprise-integrated-channels``. The Python package (``channel_integrations``),
+its Django app labels and its migrations keep their upstream names, so code that
+imports ``channel_integrations`` needs no change.
+
+.. _openedx/enterprise-integrated-channels: https://github.com/openedx/enterprise-integrated-channels
+
 An integrated channel is an abstraction meant to represent a third-party system which provides an API that can be used to transmit EdX data to the third-party system. The most common example of such a third-party system is an enterprise-level learning management system (LMS). LMS users are able to discover content made available by many different content providers and manage the learning outcomes that are produced by interaction with the content providers. In such a scenario, EdX would be the content provider while a system like SAP SuccessFactors would be the integrated channel.
 
+
+Installation
+************
+
+Install the 2U distribution::
+
+  pip install 2u-enterprise-integrated-channels
+
+The upstream ``enterprise-integrated-channels`` distribution installs the same
+``channel_integrations`` package. Uninstall it first, so the two don't overwrite each
+other's files::
+
+  pip uninstall -y enterprise-integrated-channels
 
 Getting Started with Development
 ********************************
@@ -41,7 +61,7 @@ Documentation
 
 Start by going through `the documentation`_.  If you need more help see below.
 
-.. _the documentation: https://github.com/openedx/enterprise-integrated-channels/blob/main/channel_integrations/README.md
+.. _the documentation: https://github.com/edx/2u-enterprise-integrated-channels/blob/main/src/channel_integrations/README.md
 
 
 More Help
@@ -107,28 +127,28 @@ Reporting Security Issues
 
 Please do not report security issues in public. Please email security@openedx.org.
 
-.. |pypi-badge| image:: https://img.shields.io/pypi/v/enterprise-integrated-channels.svg
-    :target: https://pypi.python.org/pypi/enterprise-integrated-channels/
+.. |pypi-badge| image:: https://img.shields.io/pypi/v/2u-enterprise-integrated-channels.svg
+    :target: https://pypi.org/project/2u-enterprise-integrated-channels/
     :alt: PyPI
 
-.. |ci-badge| image:: https://github.com/openedx/enterprise-integrated-channels/workflows/Python%20CI/badge.svg?branch=main
-    :target: https://github.com/openedx/enterprise-integrated-channels/actions
+.. |ci-badge| image:: https://github.com/edx/2u-enterprise-integrated-channels/workflows/Python%20CI/badge.svg?branch=main
+    :target: https://github.com/edx/2u-enterprise-integrated-channels/actions
     :alt: CI
 
-.. |codecov-badge| image:: https://codecov.io/github/openedx/enterprise-integrated-channels/coverage.svg?branch=main
-    :target: https://codecov.io/github/openedx/enterprise-integrated-channels?branch=main
+.. |codecov-badge| image:: https://codecov.io/github/edx/2u-enterprise-integrated-channels/coverage.svg?branch=main
+    :target: https://codecov.io/github/edx/2u-enterprise-integrated-channels?branch=main
     :alt: Codecov
 
 .. |doc-badge| image:: https://readthedocs.org/projects/enterprise-integrated-channels/badge/?version=latest
     :target: https://docs.openedx.org/projects/enterprise-integrated-channels
     :alt: Documentation
 
-.. |pyversions-badge| image:: https://img.shields.io/pypi/pyversions/enterprise-integrated-channels.svg
-    :target: https://pypi.python.org/pypi/enterprise-integrated-channels/
+.. |pyversions-badge| image:: https://img.shields.io/pypi/pyversions/2u-enterprise-integrated-channels.svg
+    :target: https://pypi.org/project/2u-enterprise-integrated-channels/
     :alt: Supported Python versions
 
-.. |license-badge| image:: https://img.shields.io/github/license/openedx/enterprise-integrated-channels.svg
-    :target: https://github.com/openedx/enterprise-integrated-channels/blob/main/LICENSE.txt
+.. |license-badge| image:: https://img.shields.io/github/license/edx/2u-enterprise-integrated-channels.svg
+    :target: https://github.com/edx/2u-enterprise-integrated-channels/blob/main/LICENSE.txt
     :alt: License
 
 .. TODO: Choose one of the statuses below and remove the other status-badge lines.

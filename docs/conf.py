@@ -1,6 +1,6 @@
 # pylint: disable=invalid-name
 """
-enterprise-integrated-channels documentation build configuration file.
+2u-enterprise-integrated-channels documentation build configuration file.
 
 This file is execfile()d with the current directory set to its
 containing dir.
@@ -22,7 +22,7 @@ from django import setup as django_setup
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.append(REPO_ROOT)
 
-VERSION = get_version('enterprise-integrated-channels')
+VERSION = get_version('2u-enterprise-integrated-channels')
 # Configure Django for autodoc usage
 os.environ['DJANGO_SETTINGS_MODULE'] = 'test_settings'
 django_setup()
@@ -74,17 +74,17 @@ source_suffix = '.rst'
 top_level_doc = 'index'
 
 # General information about the project.
-project = 'enterprise-integrated-channels'
+project = '2u-enterprise-integrated-channels'
 copyright = f'{datetime.now().year}, Axim Collaborative, Inc.'  # pylint: disable=redefined-builtin
 author = 'Axim Collaborative, Inc.'
-project_title = 'enterprise-integrated-channels'
+project_title = '2u-enterprise-integrated-channels'
 documentation_title = f"{project_title}"
 
 # Set display_github to False if you don't want "edit on Github" button
 html_context = {
     "display_github": True,  # Integrate GitHub
     "github_user": "edx",  # Username
-    "github_repo": 'enterprise-integrated-channels',  # Repo name
+    "github_repo": '2u-enterprise-integrated-channels',  # Repo name
     "github_version": "main",  # Version
     "conf_py_path": "/docs/",  # Path in the checkout to the docs root
 }
@@ -169,7 +169,7 @@ html_theme = 'sphinx_book_theme'
 # documentation.
 #
 html_theme_options = {
-    "repository_url": "https://github.com/openedx/enterprise-integrated-channels",
+    "repository_url": "https://github.com/edx/2u-enterprise-integrated-channels",
     "repository_branch": 'main',
     "path_to_docs": "docs/",
     "home_page_in_toc": True,
